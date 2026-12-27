@@ -1,0 +1,9 @@
+From: Utility <billing@example.invalid>
+To: Resident <resident@example.invalid>
+Subject: Payment received for INV-001
+Date: Tue, 29 Dec 2026 09:00:00 +0530
+Message-ID: <payment-001@example.invalid>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+Payment of INR 1500 received for invoice INV-001.

@@ -1,0 +1,12 @@
+From: Recruiter <recruiter@example.invalid>
+To: Candidate <candidate@example.invalid>
+Subject: Re: Interview invitation
+Date: Mon, 28 Dec 2026 12:00:00 +0530
+Message-ID: <interview-002@example.invalid>
+In-Reply-To: <interview-001@example.invalid>
+References: <interview-001@example.invalid>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+The interview has been rescheduled to January 11, 2027 at 2 PM IST.
+Please confirm your availability before January 7, 2027.
