@@ -1,0 +1,9 @@
+From: Utility <billing@example.invalid>
+To: Resident <resident@example.invalid>
+Subject: Electricity bill INV-001
+Date: Sun, 27 Dec 2026 09:00:00 +0530
+Message-ID: <bill-001@example.invalid>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+Invoice INV-001 for INR 1500 is due on January 5, 2027.
